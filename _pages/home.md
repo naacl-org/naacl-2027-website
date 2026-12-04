@@ -41,7 +41,7 @@ Tutorial proposal deadline | October 2, 2026 |
 Main submission deadline (ARR) | October 12, 2026 |
 Industry track submission deadline | ~~October 31, 2026~~<br>**November 13, 2026** |
 Notification of acceptance (tutorials) | November 25, 2026 |
-System demo submission deadline | December 4, 2026 |
+System demo submission deadline | ~~December 4, 2026~~<br>**December 11, 2026** |
 NAACL commitment deadline | December 23, 2026 |
 Notification of acceptance (main) | February 10, 2027 |
 Notification of acceptance (system demos) | February 10, 2027 |
