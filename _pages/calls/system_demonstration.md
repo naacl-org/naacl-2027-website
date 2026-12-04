@@ -39,7 +39,7 @@ Areas of interest include all topics related to theoretical and applied natural 
 
 |:---|---:|
 | Submission portal opens | November 1, 2026 |
-| Paper submission deadline | December 4, 2026 |
+| Paper submission deadline | **December 11, 2026** |
 | Notification of acceptance | February 10, 2027 |
 | Camera-ready submission | March 3, 2027 |
 | Main conference | June 1–5, 2027 |
