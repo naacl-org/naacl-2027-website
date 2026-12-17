@@ -69,6 +69,14 @@ Authors are encouraged to carefully consider their preferred venue before making
  > **Answer:** Essentially no. Each conference will recruit its own SACs. While you will all work side-by-side with other conference’s SACs in monitoring reviews in the ARR October cycle, your main work in the Commitment phase will be completely independent. 
 
 
+## FAQ for Visas
+
+1. How do I request a visa invitation letter?
+ > **Answer:** Please submit your request using the [visa invitation letter request form](https://docs.google.com/forms/d/e/1FAIpQLSfMhu0oim62kq8TP1rdEMx9PEbHtXGSUN5xRNoeow_X7LIOaw/viewform). Do not email the visa chairs to request a letter; all requests must be submitted through the form.
+2. What if I have not received a response to my request?
+ > **Answer:** If you have not received a response within 7 days of submitting the form, please email the visa chairs at [naacl-2027-visa-chairs@googlegroups.com](mailto:naacl-2027-visa-chairs@googlegroups.com).
+
+
 ## FAQ for Registration
 
 Coming soon!
@@ -82,5 +90,5 @@ Coming soon!
  - System demonstrations: [naacl-2027-demo-chairs@googlegroups.com](mailto:naacl-2027-demo-chairs@googlegroups.com)
  - Student Research Workshop: [naacl27-srw@googlegroups.com](mailto:naacl27-srw@googlegroups.com)
  - Tutorials: [naacl27tutorialchairs@googlegroups.com](mailto:naacl27tutorialchairs@googlegroups.com)
- - Visas: [naacl-2027-visa-chairs@googlegroups.com](mailto:naacl-2027-visa-chairs@googlegroups.com)
+ - Visas: To request a visa invitation letter, please use the [request form](https://docs.google.com/forms/d/e/1FAIpQLSfMhu0oim62kq8TP1rdEMx9PEbHtXGSUN5xRNoeow_X7LIOaw/viewform). Only email [naacl-2027-visa-chairs@googlegroups.com](mailto:naacl-2027-visa-chairs@googlegroups.com) if you have not received a response within 7 days of submitting the form.
  - For all other inquiries: [naacl2027-gc@googlegroups.com](mailto:naacl2027-gc@googlegroups.com)
