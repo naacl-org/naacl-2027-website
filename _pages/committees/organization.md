@@ -226,6 +226,7 @@ Contact: [naacl27-srw@googlegroups.com](mailto:naacl27-srw@googlegroups.com)
 %}
 
 ## Visa Chairs
+Do not email the visa chairs to request a visa invitation letter. Follow the [visa letter request instructions in the FAQ](/faq/#faq-for-visas).    
 Contact: [naacl-2027-visa-chairs@googlegroups.com](mailto:naacl-2027-visa-chairs@googlegroups.com)
 {: .contact}
 
