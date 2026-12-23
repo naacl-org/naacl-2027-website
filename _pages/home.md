@@ -20,6 +20,7 @@ The 2027 Annual Conference of the Nations of the Americas Chapter of the Associa
 .news-table { font-size: .9em; table-layout: fixed; }
 .news-table tr td:nth-child(1) { font-weight: bold; width: 10em; }
 </style>
+| December 23, 2026 | [Call for volunteers](/calls/volunteers/) is out.
 | December 17, 2026 | [Explainer video](https://youtu.be/CN-6E-EipVU?si=mvNcIaAfbx3R0cxT) on submission & commitment process is out (recommended for new authors)
 | September 12, 2026 | [System demonstration call for papers](/calls/system_demonstration/) is out.
 | September 12, 2026 | [Industry-track call for papers](/calls/industry_track/) is out.
