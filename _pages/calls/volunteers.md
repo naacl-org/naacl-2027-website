@@ -29,7 +29,7 @@ We'd like to kindly inform you that the award does not include provisions for tr
 
 | Event | Date |
 | --- | --- |
-| Application Opens | December 28, 2026 |
+| Application Opens | December 22, 2026 |
 | Application Deadline | February 17, 2027 |
 | Acceptance Notifications | February 28, 2027 |
 
